@@ -1,18 +1,19 @@
 {
-  "name": "yamllint",
-  "version": "1.0.0",
-  "title": "مكتبة yamllint للغة APL",
-  "description": "فحص ملفات YAML. كلمات عربية للغة APL تلف حزمة yamllint.",
-  "entry": "yamllint_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "yamllint"
-  ],
-  "keywords": [
-    "apl",
-    "arabic",
-    "yamllint"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-yamllint"
+ "name": "yamllint",
+ "version": "1.0.0",
+ "title": "مكتبة yamllint للغة APL",
+ "description": "فحص ملفات YAML. كلمات عربية للغة APL تلف حزمة yamllint.",
+ "entry": "yamllint_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "yamllint"
+ ],
+ "keywords": [
+  "apl",
+  "arabic",
+  "yamllint"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-yamllint",
+ "package": "yamllint"
 }
